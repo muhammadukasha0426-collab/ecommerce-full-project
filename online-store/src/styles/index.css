@@ -1,0 +1,28 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Cormorant Garamond", Georgia, serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+}
+
+:root {
+  --bg-ivory: #faf8f4;
+  --bg-surface: #ffffff;
+  --bg-sand: #f2ede4;
+  --border-soft: #e6dfd3;
+  --text-ink: #171717;
+  --text-muted: #66615a;
+  --emerald: #0b4f3a;
+  --emerald-hover: #083c2c;
+  --champagne: #b8954f;
+  --champagne-soft: rgba(184, 149, 79, 0.14);
+}
+
+html,
+body {
+  background-color: var(--bg-ivory);
+  color: var(--text-ink);
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+}
