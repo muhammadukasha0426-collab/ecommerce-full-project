@@ -1,0 +1,7 @@
+# Production-like profile: structured (JSON) logs, no Swagger unless explicitly enabled.
+logging:
+  structured:
+    format:
+      console: ecs
+  pattern:
+    level: "%5p"

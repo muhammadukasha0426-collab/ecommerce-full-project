@@ -1,0 +1,27 @@
+spring:
+  jpa:
+    hibernate:
+      ddl-auto: validate
+  flyway:
+    clean-disabled: true
+
+app:
+  jwt:
+    secret: test-only-secret-0123456789-0123456789-0123456789
+    issuer: mehraab-test
+    access-token-ttl: PT15M
+    refresh-token-ttl: P7D
+  refresh-cookie:
+    secure: false
+  cors:
+    allowed-origins: http://localhost:5173
+  auth:
+    log-tokens: false
+  storage:
+    local-root: ${java.io.tmpdir}/mehraab-test-storage
+
+springdoc:
+  api-docs:
+    enabled: true
+  swagger-ui:
+    enabled: true

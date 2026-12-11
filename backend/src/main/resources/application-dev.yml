@@ -1,0 +1,30 @@
+# Development profile. The JWT secret below is a NON-PRODUCTION placeholder that only
+# exists so a fresh checkout can start locally. Always set JWT_SECRET in real environments.
+spring:
+  jpa:
+    show-sql: false
+
+app:
+  jwt:
+    secret: ${JWT_SECRET:dev-only-insecure-secret-change-me-0123456789abcdef}
+  refresh-cookie:
+    secure: ${REFRESH_COOKIE_SECURE:false}
+  cors:
+    allowed-origins: ${CORS_ALLOWED_ORIGINS:http://localhost:5173,http://localhost:5174}
+  auth:
+    log-tokens: true
+
+springdoc:
+  api-docs:
+    enabled: ${SWAGGER_ENABLED:true}
+  swagger-ui:
+    enabled: ${SWAGGER_ENABLED:true}
+
+management:
+  endpoint:
+    health:
+      show-details: when-authorized
+
+logging:
+  level:
+    com.mehraab: DEBUG
